@@ -1,6 +1,6 @@
 var express = require('express');
 var router = express.Router();
-var crtlMain = require('../controllers/main');
+var crtlMain = require('../controlers/main');
 
 /* GET home page. */
 router.get('/', function(req, res, next) {
